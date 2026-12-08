@@ -4,19 +4,21 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="FRESH MART - Fresh groceries and daily essentials.">
   <title>FRESH MART | Grocery Shop</title>
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
 
 <header class="header">
-  <a href="#" class="logo">🛒 FRESH MART</a>
+  <a href="#home" class="logo">🛒 FRESH MART</a>
 
   <nav>
     <a href="#home" data-i18n="home">Home</a>
     <a href="#products" data-i18n="products">Products</a>
     <a href="#about" data-i18n="about">About</a>
     <a href="#contact" data-i18n="contact">Contact</a>
+    <a href="#checkout" data-i18n="checkoutNav">Checkout</a>
   </nav>
 
   <select id="languageSelect" aria-label="Language">
@@ -29,14 +31,18 @@
   </select>
 
   <button class="cart-button" id="cartButton">
-    🛒 Cart (<span id="cartCount">0</span>)
+    🛒 <span data-i18n="cart">Cart</span>
+    (<span id="cartCount">0</span>)
   </button>
 </header>
 
 <main>
+
   <section id="home" class="hero">
     <h1 data-i18n="welcome">Fresh Food, Fresh Life!</h1>
-    <p data-i18n="subtitle">Your daily grocery shopping made easy.</p>
+    <p data-i18n="subtitle">
+      Your daily grocery shopping made easy.
+    </p>
     <a href="#products" class="btn" data-i18n="shop">Shop Now</a>
   </section>
 
@@ -46,6 +52,7 @@
     <input
       type="search"
       id="productSearch"
+      data-i18n-placeholder="search"
       placeholder="Search products..."
     >
 
@@ -61,18 +68,88 @@
 
   <section id="contact" class="contact">
     <h2 data-i18n="contactTitle">Contact Us</h2>
-    <p data-i18n="contactText">We are happy to help you!</p>
+    <p data-i18n="contactText">
+      We are happy to help you!
+    </p>
   </section>
+
+  <section id="checkout" class="checkout-section">
+    <h2 data-i18n="checkoutTitle">Checkout</h2>
+
+    <p data-i18n="checkoutSubtitle">
+      Complete your order information
+    </p>
+
+    <form id="orderForm">
+
+      <label for="customerName" data-i18n="nameLabel">
+        Your Name
+      </label>
+
+      <input
+        type="text"
+        id="customerName"
+        data-i18n-placeholder="namePlaceholder"
+        placeholder="Enter your name"
+        required
+      >
+
+      <label for="customerPhone" data-i18n="phoneLabel">
+        Phone Number
+      </label>
+
+      <input
+        type="tel"
+        id="customerPhone"
+        data-i18n-placeholder="phonePlaceholder"
+        placeholder="Enter your phone number"
+        required
+      >
+
+      <label for="customerAddress" data-i18n="addressLabel">
+        Delivery Address
+      </label>
+
+      <textarea
+        id="customerAddress"
+        data-i18n-placeholder="addressPlaceholder"
+        placeholder="Enter your address"
+        required
+      ></textarea>
+
+      <button type="submit" data-i18n="placeOrder">
+        Place Order
+      </button>
+
+    </form>
+
+    <p id="orderMessage" role="status" aria-live="polite"></p>
+
+    <p class="demo-notice" data-i18n="demoNotice">
+      Demo only. No real order or payment will be processed.
+    </p>
+  </section>
+
 </main>
 
 <div id="cartPanel" class="cart-panel" hidden>
+
   <div class="cart-heading">
-    <h2>🛒 Shopping Cart</h2>
-    <button id="closeCart">✕</button>
+    <h2>🛒 <span data-i18n="cartTitle">Shopping Cart</span></h2>
+    <button id="closeCart" aria-label="Close cart">✕</button>
   </div>
 
   <div id="cartItems"></div>
-  <h3>Total: ¥<span id="cartTotal">0</span></h3>
+
+  <h3>
+    <span data-i18n="total">Total</span>:
+    ¥<span id="cartTotal">0</span>
+  </h3>
+
+  <button id="goCheckout" class="checkout-button" data-i18n="goCheckout">
+    Go to Checkout
+  </button>
+
 </div>
 
 <footer>
