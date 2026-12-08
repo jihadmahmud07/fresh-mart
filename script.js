@@ -528,3 +528,133 @@ renderProducts();
 renderCart();
 
 console.log("FRESH MART Website is ready!");
+
+/* ===== PROFESSIONAL HERO UPDATE ===== */
+
+.hero {
+  min-height: 470px;
+  padding: 85px 8%;
+  background:
+    radial-gradient(circle at 85% 20%, rgba(255,255,255,.15), transparent 25%),
+    linear-gradient(120deg, #073b28, #13834d 70%, #56ae70);
+}
+
+.hero-content {
+  position: relative;
+  z-index: 2;
+  max-width: 700px;
+}
+
+.hero-label {
+  display: inline-block;
+  margin-bottom: 20px;
+  padding: 8px 15px;
+  border: 1px solid rgba(255,255,255,.3);
+  border-radius: 30px;
+  color: white;
+  font-size: 13px;
+  font-weight: bold;
+  letter-spacing: 1px;
+}
+
+.hero-buttons {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 20px;
+}
+
+.hero-secondary {
+  color: white;
+  font-weight: bold;
+}
+
+.hero-benefits {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+  margin-top: 35px;
+  color: #e4f6e9;
+  font-size: 13px;
+}
+
+/* ===== CATEGORY SECTION ===== */
+
+.categories {
+  padding: 65px 7%;
+  text-align: center;
+  background: white;
+}
+
+.categories h2 {
+  color: #083b28;
+  font-size: 30px;
+  font-weight: 800;
+}
+
+.category-subtitle {
+  margin: 8px 0 30px;
+  color: #6b7c70;
+}
+
+.category-grid {
+  display: grid;
+  grid-template-columns: repeat(6, minmax(0, 1fr));
+  gap: 18px;
+}
+
+.category-card {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  min-height: 155px;
+  padding: 20px 10px;
+  border: 1px solid #e3ebe5;
+  border-radius: 15px;
+  background: #f7faf7;
+  color: #11613b;
+  transition: .25s;
+}
+
+.category-card span {
+  font-size: 42px;
+}
+
+.category-card h3 {
+  font-size: 14px;
+}
+
+.category-card:hover {
+  transform: translateY(-5px);
+  border-color: #198754;
+  background: #eaf7ef;
+  box-shadow: 0 8px 25px rgba(20,70,40,.08);
+}
+
+@media (max-width: 900px) {
+  .category-grid {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
+
+@media (max-width: 500px) {
+  .hero {
+    padding: 65px 6%;
+  }
+
+  .hero-benefits {
+    gap: 10px;
+    flex-direction: column;
+  }
+
+  .category-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .categories {
+    padding: 45px 5%;
+  }
+}
+
