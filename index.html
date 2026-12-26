@@ -1,11 +1,15 @@
-
 <!DOCTYPE html>
 <html lang="en">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="FRESH MART - Fresh groceries and daily essentials.">
+  <meta name="description" content="FRESH MART - International online grocery shop.">
   <title>FRESH MART | Grocery Shop</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Bengali:wght@400;600;700;800&family=Noto+Sans+Devanagari:wght@400;600;700;800&family=Noto+Sans+JP:wght@400;500;700;900&family=Noto+Sans+Myanmar:wght@400;600;700&family=Noto+Sans+Sinhala:wght@400;600;700;800&family=Noto+Sans:wght@400;600;700;800;900&display=swap" rel="stylesheet">
+
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
@@ -28,9 +32,10 @@
     <option value="ne">🇳🇵 नेपाली</option>
     <option value="si">🇱🇰 සිංහල</option>
     <option value="vi">🇻🇳 Tiếng Việt</option>
+    <option value="my">🇲🇲 မြန်မာ</option>
   </select>
 
-  <button class="cart-button" id="cartButton">
+  <button type="button" class="cart-button" id="cartButton">
     🛒 <span data-i18n="cart">Cart</span>
     (<span id="cartCount">0</span>)
   </button>
@@ -38,79 +43,73 @@
 
 <main>
 
-<section id="home" class="hero">
-  <div class="hero-content">
-    <span class="hero-label">🌿 FRESH & HEALTHY</span>
+  <section id="home" class="hero">
+    <div class="hero-content">
+      <span class="hero-label" data-i18n="heroLabel">🌿 FRESH &amp; HEALTHY</span>
 
-    <h1 data-i18n="welcome">
-      Fresh Food, Fresh Life!
-    </h1>
+      <h1 data-i18n="welcome">Fresh Food, Fresh Life!</h1>
 
-    <p data-i18n="subtitle">
-      Your daily grocery shopping made easy.
-    </p>
+      <p data-i18n="subtitle">Your daily grocery shopping made easy.</p>
 
-    <div class="hero-buttons">
-      <a href="#products" class="btn" data-i18n="shop">
-        Shop Now
-      </a>
+      <div class="hero-buttons">
+        <a href="#products" class="btn" data-i18n="shop">Shop Now</a>
+        <a href="#categories" class="hero-secondary" data-i18n="exploreCategories">Explore Categories →</a>
+      </div>
 
-      <a href="#categories" class="hero-secondary">
-        Explore Categories →
-      </a>
+      <div class="hero-benefits">
+        <span data-i18n="benefit1">✓ Fresh Products</span>
+        <span data-i18n="benefit2">✓ Quality Selection</span>
+        <span data-i18n="benefit3">✓ Easy Shopping</span>
+      </div>
     </div>
+  </section>
 
-    <div class="hero-benefits">
-      <span>✓ Fresh Products</span>
-      <span>✓ Quality Selection</span>
-      <span>✓ Easy Shopping</span>
+  <section id="categories" class="categories">
+    <h2 data-i18n="categoryTitle">Shop by Category</h2>
+    <p class="category-subtitle" data-i18n="categorySubtitle">Explore our everyday grocery essentials</p>
+
+    <div class="category-grid" id="categoryGrid">
+      <button type="button" class="category-card active" data-category="all">
+        <span>🛒</span>
+        <h3 data-i18n="catAll">All Products</h3>
+      </button>
+
+      <button type="button" class="category-card" data-category="fruits">
+        <span>🍎</span>
+        <h3 data-i18n="catFruits">Fruits</h3>
+      </button>
+
+      <button type="button" class="category-card" data-category="vegetables">
+        <span>🥬</span>
+        <h3 data-i18n="catVegetables">Vegetables</h3>
+      </button>
+
+      <button type="button" class="category-card" data-category="dairy">
+        <span>🥛</span>
+        <h3 data-i18n="catDairy">Dairy</h3>
+      </button>
+
+      <button type="button" class="category-card" data-category="rice">
+        <span>🍚</span>
+        <h3 data-i18n="catRice">Rice &amp; Grains</h3>
+      </button>
+
+      <button type="button" class="category-card" data-category="spices">
+        <span>🌶️</span>
+        <h3 data-i18n="catSpices">Spices &amp; Tea</h3>
+      </button>
+
+      <button type="button" class="category-card" data-category="daily">
+        <span>🥚</span>
+        <h3 data-i18n="catDaily">Daily Essentials</h3>
+      </button>
     </div>
-  </div>
-</section>
-
-<section id="categories" class="categories">
-  <h2>Shop by Category</h2>
-  <p class="category-subtitle">
-    Explore our everyday grocery essentials
-  </p>
-
-  <div class="category-grid">
-
-    <a href="#products" class="category-card">
-      <span>🍎</span>
-      <h3>Fruits</h3>
-    </a>
-
-    <a href="#products" class="category-card">
-      <span>🥬</span>
-      <h3>Vegetables</h3>
-    </a>
-
-    <a href="#products" class="category-card">
-      <span>🥛</span>
-      <h3>Dairy</h3>
-    </a>
-
-    <a href="#products" class="category-card">
-      <span>🍚</span>
-      <h3>Rice & Grains</h3>
-    </a>
-
-    <a href="#products" class="category-card">
-      <span>🥚</span>
-      <h3>Daily Essentials</h3>
-    </a>
-
-    <a href="#products" class="category-card">
-      <span>🛒</span>
-      <h3>All Products</h3>
-    </a>
-
-  </div>
-</section>
+  </section>
 
   <section id="products" class="products">
     <h2 data-i18n="ourProducts">Our Products</h2>
+
+    <div class="country-filters" id="countryFilters"></div>
 
     <input
       type="search"
@@ -124,31 +123,20 @@
 
   <section id="about" class="about">
     <h2 data-i18n="aboutTitle">About FRESH MART</h2>
-    <p data-i18n="aboutText">
-      We make your everyday grocery shopping simple and convenient.
-    </p>
+    <p data-i18n="aboutText">We make your everyday grocery shopping simple and convenient.</p>
   </section>
 
   <section id="contact" class="contact">
     <h2 data-i18n="contactTitle">Contact Us</h2>
-    <p data-i18n="contactText">
-      We are happy to help you!
-    </p>
+    <p data-i18n="contactText">We are happy to help you!</p>
   </section>
 
   <section id="checkout" class="checkout-section">
     <h2 data-i18n="checkoutTitle">Checkout</h2>
-
-    <p data-i18n="checkoutSubtitle">
-      Complete your order information
-    </p>
+    <p data-i18n="checkoutSubtitle">Complete your order information</p>
 
     <form id="orderForm">
-
-      <label for="customerName" data-i18n="nameLabel">
-        Your Name
-      </label>
-
+      <label for="customerName" data-i18n="nameLabel">Your Name</label>
       <input
         type="text"
         id="customerName"
@@ -157,10 +145,7 @@
         required
       >
 
-      <label for="customerPhone" data-i18n="phoneLabel">
-        Phone Number
-      </label>
-
+      <label for="customerPhone" data-i18n="phoneLabel">Phone Number</label>
       <input
         type="tel"
         id="customerPhone"
@@ -169,10 +154,7 @@
         required
       >
 
-      <label for="customerAddress" data-i18n="addressLabel">
-        Delivery Address
-      </label>
-
+      <label for="customerAddress" data-i18n="addressLabel">Delivery Address</label>
       <textarea
         id="customerAddress"
         data-i18n-placeholder="addressPlaceholder"
@@ -180,26 +162,41 @@
         required
       ></textarea>
 
-      <button type="submit" data-i18n="placeOrder">
-        Place Order
-      </button>
+      <label data-i18n="paymentLabel">Payment Method</label>
+      <div class="payment-options">
+        <label class="payment-option">
+          <input type="radio" name="paymentMethod" value="Cash on Delivery" checked>
+          <span data-i18n="payCod">Cash on Delivery</span>
+        </label>
+        <label class="payment-option">
+          <input type="radio" name="paymentMethod" value="Bank Transfer">
+          <span data-i18n="payBank">Bank Transfer (Demo)</span>
+        </label>
+        <label class="payment-option">
+          <input type="radio" name="paymentMethod" value="Card Payment">
+          <span data-i18n="payCard">Card Payment (Demo)</span>
+        </label>
+      </div>
 
+      <button type="submit" data-i18n="placeOrder">Place Order</button>
+
+      <div class="order-actions">
+        <button type="button" id="copyOrderBtn" class="alt-order-btn" data-i18n="copyOrder">Copy Order Text</button>
+        <button type="button" id="whatsappOrderBtn" class="alt-order-btn whatsapp" data-i18n="whatsappOrder">WhatsApp Order</button>
+        <button type="button" id="emailOrderBtn" class="alt-order-btn" data-i18n="emailOrder">Email Order</button>
+      </div>
     </form>
 
     <p id="orderMessage" role="status" aria-live="polite"></p>
-
-    <p class="demo-notice" data-i18n="demoNotice">
-      Demo only. No real order or payment will be processed.
-    </p>
+    <p class="demo-notice" data-i18n="demoNotice">Demo only. No real order or payment will be processed.</p>
   </section>
 
 </main>
 
 <div id="cartPanel" class="cart-panel" hidden>
-
   <div class="cart-heading">
     <h2>🛒 <span data-i18n="cartTitle">Shopping Cart</span></h2>
-    <button id="closeCart" aria-label="Close cart">✕</button>
+    <button type="button" id="closeCart" aria-label="Close cart">✕</button>
   </div>
 
   <div id="cartItems"></div>
@@ -209,11 +206,10 @@
     ¥<span id="cartTotal">0</span>
   </h3>
 
-  <button id="goCheckout" class="checkout-button" data-i18n="goCheckout">
-    Go to Checkout
-  </button>
-
+  <button type="button" id="goCheckout" class="checkout-button" data-i18n="goCheckout">Go to Checkout</button>
 </div>
+
+<div id="toast" class="toast" role="status" aria-live="polite"></div>
 
 <footer>
   <p>© 2026 FRESH MART. All Rights Reserved.</p>
