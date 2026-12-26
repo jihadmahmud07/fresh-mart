@@ -874,3 +874,35 @@ footer {
     grid-template-columns: 1fr;
   }
 }
+/* PRODUCT COUNT & LOAD MORE */
+
+.product-count {
+  margin-top: 28px;
+  color: var(--muted);
+  font-size: 14px;
+  font-weight: 600;
+}
+
+.load-more-wrap {
+  margin-top: 14px;
+}
+
+.load-more-btn {
+  padding: 13px 30px;
+  border: 1.5px solid var(--green);
+  border-radius: 9px;
+  background: white;
+  color: var(--dark-green);
+  font-size: 15px;
+  font-weight: 700;
+  transition: 0.2s;
+}
+
+.load-more-btn:hover {
+  background: var(--green);
+  color: white;
+}
+
+.load-more-btn[hidden] {
+  display: none !important;
+}
